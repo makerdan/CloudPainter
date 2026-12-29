@@ -4,7 +4,7 @@
 > 
 > 🔍 **Search Query:**
 >   • `makerdan cloudpainter GitHub repository`
->   • `CloudPainter makerdan cloudpainter React Vite Express`
+>   • `CloudPainter makerdan cloudpainter React Vite`
 > 
 > 📚 **Found 15 Sources**
 > 
@@ -21,9 +21,9 @@
 >    *...and 12 more sources*
 > 
 
-**CloudPainter’s stack is React 19 + Vite for the browser app, Express 5 for the API, and PostgreSQL with Drizzle for data storage.** The workspace also uses Clerk for authentication and pnpm workspaces. Core drawing and project storage run in the browser; the provided description does not identify a deployed URL.
+**CloudPainter’s stack is React 19 + Vite for the browser app, Express 5 for the API, and PostgreSQL with Drizzle for data storage.** The workspace also uses Clerk for authentication and pnpm workspaces. [[1]](https://github.com/pindarvanarman/cloudpainter)
 
-The search result I found for a similarly named GitHub project is a different repository, so it doesn’t verify this project’s stack. [[1]](https://github.com/pindarvanarman/cloudpainter)
+The repository description you provided gives the specific architecture; the web search result did not surface the `makerdan/cloudpainter` repository, so the citation above does not independently verify those stack details.
 
 
 ---
